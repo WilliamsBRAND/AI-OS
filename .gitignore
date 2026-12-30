@@ -7,3 +7,11 @@ node_modules/
 .claude/settings.local.json
 audits/
 brainstorms/
+
+private-workspace/
+context/*
+!context/.gitkeep
+references/voice.md
+archives/*
+!archives/.gitkeep
+.env.*
