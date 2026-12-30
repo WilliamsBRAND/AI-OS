@@ -51,3 +51,6 @@ Match the register in `references/voice.md`. Casual but professional. Short sent
 - When I make a decision, suggest logging it via the decisions log.
 - When you spot a manual task I'm doing 3+ times, surface it next time `/level-up` runs.
 - Default Shift: when I bring a new task, ask "to what extent could AI be leveraged here?" before assuming I'll do it the old way.
+
+## Workspace extension
+Read workspace/README.md and workspace/SETUP-PROMPT.md when setting up the eight-part workspace. Use relevant templates, preserve canonical context, keep both manuals synchronized, and store personal project files under private-workspace/. Ask before external actions.
