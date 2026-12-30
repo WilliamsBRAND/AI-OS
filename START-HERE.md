@@ -1,5 +1,7 @@
 # Start here — AI Workspace Starter Kit
 
+**Start here:** [ChatGPT setup (no coding)](CHATGPT-SETUP.md) · [Claude Code / Codex setup](workspace/SETUP-PROMPT.md) · [Eight workspace components](workspace/README.md)
+
 Adapted by Tomide Williams from Nate Herk's AIS-OS. No coding experience is required to follow the guide, but you need access to Claude Code or Codex.
 
 1. Download the repository using Code > Download ZIP, extract it into a private local folder, or clone it with Git.
