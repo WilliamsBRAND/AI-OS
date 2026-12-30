@@ -15,3 +15,7 @@ Keep your personal workspace private. Never commit credentials, customer data or
 Official setup: [Claude Code](https://code.claude.com/docs/en/overview) | [Codex](https://developers.openai.com/codex/)
 
 For the original architecture and all six skills, see [the original guide](UPSTREAM-README.md).
+
+## Build your own workspace
+
+Open [the eight-part workspace kit](workspace/README.md). Start with personal context and instructions, then add knowledge and projects. Choose a template and test a repeated task before adding integrations or automation. Try the [LinkedIn example](workspace/examples/linkedin/README.md) as your first exercise.
