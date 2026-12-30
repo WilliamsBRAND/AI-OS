@@ -1,5 +1,7 @@
 # AI Workspace Starter Kit
 
+**Start here:** [ChatGPT setup (no coding)](CHATGPT-SETUP.md) · [Claude Code / Codex setup](workspace/SETUP-PROMPT.md) · [Eight workspace components](workspace/README.md)
+
 A practical, free starter kit to turn Claude Code or Codex into a personal AI workspace that understands your work, remembers useful context and helps you complete repeatable tasks.
 
 Curated and extended by [Tomide Williams](https://thetomidewilliams.com), based on [Nate Herk's AIS-OS](https://github.com/nateherkai/AIS-OS).
